@@ -1,0 +1,20 @@
+{
+  "liberty_sha256": {
+    "asap7sc7p5t_INVBUF_RVT_TT_nldm_220122.lib": "a4ceb32e418e1aac8667e28fbd8e9e46baf520180be4db075598a4d7c681a56e",
+    "asap7sc7p5t_SEQ_RVT_TT_nldm_220123.lib": "57a0b403485b99ebd676942af4673ac086b86c7c75fbdc3e5c0038501dd22ba3",
+    "asap7sc7p5t_SIMPLE_RVT_TT_nldm_211120.lib": "fa92e6ab1481810602811b1eea54bc016a341f11fb5188d7512c026599adf038"
+  },
+  "binary_sha256": {
+    "yosys": "dab84e88b53146fe22d675a142de32b1e545ee9b7fe1054238f6220245b24c8d",
+    "sta": "9630070fdbcfd2a92a9d0dc6b6e5480f7be8e216b720f1fb32f447fb4cedc2ff",
+    "iverilog": "1ba67856249142771239573b5d51c7f6e4d67a1e7931a0d0fab56e0d473d2167",
+    "berkeley-abc": "9f8539df83c751324a16ee98878b0e7e200a7ed4916d5270da3d9b2390c5ffc7",
+    "vvp": "075b114070eed3bc72e0e4559decf40520f3b693b1da9c94bba1defe8896966d"
+  },
+  "versions": {
+    "yosys": "Yosys 0.9 (git sha1 1979e0b)",
+    "sta": "2.0.17",
+    "abc": "UC Berkeley, ABC 1.01 (compiled Jan 29 2022 01:26:07)",
+    "iverilog": "Icarus Verilog version 11.0 (stable) ()"
+  }
+}

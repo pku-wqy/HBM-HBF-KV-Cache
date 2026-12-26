@@ -1,0 +1,52 @@
+{
+  "model": "Qwen2.5-0.5B geometry",
+  "layers": 24,
+  "kv_heads": 2,
+  "head_dim": 64,
+  "dtype_bytes": 2,
+  "block_tokens": 512,
+  "train_fraction": 0.4,
+  "window_requests": 64,
+  "hbm_slots": 512,
+  "hbf_slots": 8192,
+  "write_buffer_slots": 32,
+  "max_active": 8,
+  "decode_quantum": 32,
+  "lambda_t": 0.5,
+  "async_write_fraction": 0.25,
+  "prefill_tok_s": 20988.676312,
+  "decode_tok_s": 46.94813639,
+  "gpu_prefill_w": 63.20133,
+  "gpu_decode_w": 17.24429,
+  "idle_board_w": 51.62,
+  "hbm_GB_s": 180,
+  "hbm_pJ_bit": 3.5,
+  "gate_low_pJ": 0.0413,
+  "gate_high_pJ": 0.0495,
+  "lut_gate_low_pJ": 0.0568,
+  "lut_gate_high_pJ": 0.0708,
+  "table_low_pJ": 5.7,
+  "table_high_pJ": 6.99,
+  "ttft_slo_s": 3,
+  "req_slo_s": 45,
+  "load_factor": 0.7,
+  "profile": "hbf2",
+  "profiles": {
+    "hbf2": {
+      "read_GB_s": 644.245,
+      "write_GB_s": 644.245,
+      "read_us": 12,
+      "write_us": 120,
+      "read_pJ_bit": 10.5,
+      "write_pJ_bit": 100
+    },
+    "hbf1": {
+      "read_GB_s": 1288.49,
+      "write_GB_s": 1288.49,
+      "read_us": 12,
+      "write_us": 120,
+      "read_pJ_bit": 10.5,
+      "write_pJ_bit": 100
+    }
+  }
+}

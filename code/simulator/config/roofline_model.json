@@ -1,0 +1,11 @@
+{
+  "Name": "Course-Qwen2.5-0.5B",
+  "Nhead": 14,
+  "Dmodel": 896,
+  "Nlayer": 24,
+  "Max_Token": 32768,
+  "Wnum_in_MLP": 3,
+  "FFN_Hidden": 4864,
+  "Grouped_Query": "True",
+  "Grouped_Num": 7
+}

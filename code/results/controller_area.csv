@@ -1,0 +1,5 @@
+case,standard_cells,dff_bits,cell_area_um2
+hit_hint_no_table,11640,1117,1090.234080
+always,8821,1116,867.626640
+hit_hint_with_table,113766,19037,12009.925080
+parent_with_table,107848,18012,11393.686800
